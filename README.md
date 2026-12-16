@@ -118,6 +118,29 @@ run a secret scanner before every release.
 
 See [SECURITY.md](SECURITY.md) for private vulnerability reporting.
 
+##cite
+
+@inproceedings{dey-etal-2026-schema,
+    title = "Schema-Hierarchical Soft Prompts for Structured Information Extraction",
+    author = "Dey, Soumyadeep  and
+      Tenneti, Srikanth  and
+      Mishra, Bamdev  and
+      Niranjan, Shobhit  and
+      Datar, Mayur",
+    editor = "Atanasova, Pepa  and
+      Haffari, Gholamreza  and
+      Wang, Minghan",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-industry.124/",
+    doi = "10.18653/2026.emnlp-industry.124",
+    pages = "2127--2148",
+    ISBN = "979-8-89176-460-6""
+}
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
